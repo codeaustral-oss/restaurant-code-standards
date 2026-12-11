@@ -1,0 +1,10 @@
+category,metric,value,basis
+IBC 1004.5,Dining room (tables and chairs),15 sq ft/occupant,net
+IBC 1004.5,Standing bar space,5 sq ft/occupant,net
+IBC 1004.5,Commercial kitchen,200 sq ft/occupant,gross
+IPC 403.1,Restaurant water closets,1 per 75 per sex,half occupant load rounded up
+IPC 403.1,Restaurant lavatories,1 per 200 per sex,half occupant load rounded up
+IPC 403.1,Bar water closets,1 per 40 per sex,half occupant load rounded up
+IPC 403.1,Small-venue single restroom exception,<= 15 total occupants,model IPC
+ADA 2010,Accessible dining seats,>= 5% of seating,distributed
+ADA 2010,Accessible aisle clear width,>= 36 inches,continuous route

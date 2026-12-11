@@ -1,0 +1,51 @@
+{
+  "source": "Wobistro (CodeAustral LLC)",
+  "canonical": "https://wobistro.com/blog/restaurant-restroom-requirements/",
+  "updated": "2026-12-10",
+  "ibc_table_1004_5_occupant_load_factors": [
+    {
+      "use": "Dining room (unconcentrated: tables and chairs)",
+      "sqft_per_occupant": 15,
+      "basis": "net"
+    },
+    {
+      "use": "Assembly (concentrated: chairs only, not fixed)",
+      "sqft_per_occupant": 7,
+      "basis": "net"
+    },
+    {
+      "use": "Standing bar / waiting space",
+      "sqft_per_occupant": 5,
+      "basis": "net"
+    },
+    {
+      "use": "Commercial kitchen",
+      "sqft_per_occupant": 200,
+      "basis": "gross"
+    }
+  ],
+  "ipc_table_403_1_plumbing_ratios": [
+    {
+      "use": "Restaurants, banquet halls and food courts",
+      "water_closets_per_sex": "1 per 75",
+      "lavatories_per_sex": "1 per 200",
+      "drinking_fountains": "1 per 500",
+      "service_sink": 1
+    },
+    {
+      "use": "Nightclubs, bars, taverns and dance halls",
+      "water_closets_per_sex": "1 per 40",
+      "lavatories_per_sex": "1 per 75",
+      "drinking_fountains": "1 per 500",
+      "service_sink": 1
+    }
+  ],
+  "ada_2010_dining_clearances": {
+    "accessible_seating_minimum_pct": 5,
+    "accessible_route_clear_width_inches": 36,
+    "table_surface_height_min_inches": 28,
+    "table_surface_height_max_inches": 34,
+    "small_venue_single_restroom_threshold_ipc": 15,
+    "takeout_public_area_exemption_sqft": 300
+  }
+}
